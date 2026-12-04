@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日路線圖｜跟風遊首爾</title>
+<link rel="stylesheet" href="guide.css">
+<link rel="stylesheet" href="vendor/leaflet.css">
+<link rel="stylesheet" href="routes.css">
+<script src="vendor/leaflet.js" defer></script>
+<script src="route-data.js" defer></script>
+<script src="routes.js" defer></script>
+</head>
+<body>
+<header class="route-heading"><div class="wrap">
+<p>2027 年 2 月 21–27 日 · 首爾</p>
+<h1>每日路線圖</h1>
+</div></header>
+<nav class="nav" aria-label="網站導覽"><div class="wrap"><a href="./">首頁</a><a href="itinerary.html">七日行程</a><a href="food.html">美食精選</a><a href="restaurants.html">餐廳與小食</a><a href="cafes.html">咖啡與茶</a><a href="events.html">同期活動</a><a href="shopping.html">購物清單</a><a href="creators.html">KOL 來源</a><a href="episodes.html">TVB 逐集對照</a><a href="transport.html">住宿與交通</a><a href="hotels.html">明洞酒店</a><a href="video-picks.html">影片美食備選</a></div><a href="routes.html" aria-current="page">每日路線圖</a></nav>
+<main class="wrap route-page">
+<nav id="route-dates" class="route-dates" aria-label="選擇行程日期">
+<a href="#d1">2 月 21 日</a><a href="#d2">2 月 22 日</a><a href="#d3">2 月 23 日</a><a href="#d4">2 月 24 日</a><a href="#d5">2 月 25 日</a><a href="#d6">2 月 26 日</a><a href="#d7">2 月 27 日</a>
+</nav>
+<section aria-labelledby="route-title">
+<div class="route-top">
+<div><h2 id="route-title"></h2><a id="route-itinerary" href="itinerary.html">返回當日詳細行程</a></div>
+<div class="route-actions">
+<button id="route-fit" type="button">查看全日</button>
+<button id="route-city" type="button" hidden>放大市區</button>
+<label><input type="checkbox" id="route-options"> 顯示附近備選</label>
+</div>
+</div>
+<p class="route-note">連線顯示停靠次序。實線串起步行段，虛線串起公共交通段。實際走法、轉乘及出口請看逐段導航。酒店圖釘是明洞參考點，機場客運大樓請按機票確認。</p>
+<div class="route-legend">
+<span class="food">餐飲</span><span class="sights">景點及購物</span><span class="hotels">住宿</span><span class="transfer">交通</span>
+</div>
+<div class="route-layout">
+<div id="route-map" role="region" aria-label="首爾每日停靠點地圖"></div>
+<div class="route-list">
+<h3>停靠次序</h3>
+<ol id="route-stops"></ol>
+<div id="route-backup" hidden><h3>備選地點</h3><ul id="route-option-list"></ul></div>
+</div>
+</div>
+<noscript><p>請啟用 JavaScript 查看地圖，或返回<a href="itinerary.html">七日行程</a>。</p></noscript>
+</section>
+</main>
+</body>
+</html>
