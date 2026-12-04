@@ -1,0 +1,34 @@
+.route-heading { padding: 2rem 0; background: #f2eadb; }
+.route-heading p { margin: 0 0 .25rem; }
+.route-heading h1 { margin: 0; }
+.route-page { padding-block: 1.5rem 3rem; }
+.route-dates, .route-actions, .route-legend { display: flex; flex-wrap: wrap; align-items: center; gap: .55rem; }
+.route-dates a, .route-actions button { padding: .55rem .85rem; background: white; border: 1px solid #b6b9ae; border-radius: .5rem; color: #233e39; font: inherit; }
+.route-dates a[aria-current] { color: white; background: #23524a; border-color: #23524a; }
+.route-top { display: flex; justify-content: space-between; flex-wrap: wrap; gap: .75rem; align-items: end; margin-top: 1rem; }
+.route-top h2 { margin: 0; }
+.route-note { margin: 1rem 0 .5rem; }
+.route-legend { margin-bottom: .8rem; gap: .65rem 1rem; }
+.food { --pin: #a62d31; }
+.sights { --pin: #245db1; }
+.hotels { --pin: #287045; }
+.transfer { --pin: #535269; }
+.route-legend span::before { content: ''; display: inline-block; width: .75em; height: .75em; background: var(--pin); border-radius: 50%; margin-right: .35em; }
+.route-layout { display: grid; grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr); gap: 1rem; align-items: start; }
+#route-map { height: min(65vh, 36rem); min-height: 25rem; border: 1px solid #aebbb3; border-radius: .65rem; z-index: 0; }
+.route-list { max-height: min(65vh, 36rem); overflow-y: auto; padding: .25rem .75rem; background: white; border-radius: .65rem; border: 1px solid #d2dcd4; }
+.route-list ol { list-style: none; padding: 0; }
+.route-list li { padding: .65rem 0; border-top: 1px solid #e0e7e0; }
+.route-list li p { margin: .3rem 0; }
+.route-list button { border: 0; background: none; font: inherit; font-weight: bold; text-align: left; color: #183f37; padding: 0; }
+.route-list button, .route-actions button { cursor: pointer; }
+.route-num, .route-pin { background: var(--pin); color: white; border-radius: 1rem; padding: .14rem .42rem; font-weight: bold; }
+.route-pin { display: grid; place-items: center; height: 100%; padding: 0; border: 2px solid white; box-shadow: 0 1px 4px #0006; white-space: nowrap; }
+.route-list small { display: block; margin-top: .25rem; }
+.route-list a, .route-popup a { margin-right: .7rem; }
+.route-day-link { margin-block: .55rem; }
+@media (max-width: 760px) {
+  .route-layout { grid-template-columns: 1fr; }
+  #route-map { height: 51vh; min-height: 18rem; }
+  .route-list { max-height: none; }
+}
