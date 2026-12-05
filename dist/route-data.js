@@ -3,52 +3,30 @@ const routeDays = [
     "title": "抵埗與明洞",
     "stops": [
       {
-        "name": "仁川國際機場",
-        "at": "早上",
-        "note": "早機抵埗。核對機票上的客運大樓，照指示搭 AREX。",
-        "mode": "walking",
+        "name": "仁川國際機場 T1",
+        "at": "13:50",
+        "note": "國泰 CX410 抵埗。辦理入境及取行李後，搭 6015 機場巴士。",
+        "mode": "transit",
         "coords": [
-          37.4625,
-          126.4391667
+          37.44969,
+          126.45045
         ],
         "kind": "transfer"
       },
       {
-        "name": "首爾站 AREX",
-        "at": "抵埗後",
-        "note": "在首爾站轉地鐵 4 號線前往明洞。",
+        "name": "Nine Tree by Parnas Seoul Myeongdong II",
+        "at": "約 16:30–17:30",
+        "note": "6015 到乙支路二街 Pine Avenue，步行約 5 分鐘。15:00 起可入住。",
         "mode": "transit",
         "coords": [
-          37.5537,
-          126.9696
-        ],
-        "kind": "transfer"
-      },
-      {
-        "name": "明洞餃子總店",
-        "at": "約 13:00",
-        "note": "午餐吃刀切麵和蒸餃。",
-        "mode": "transit",
-        "coords": [
-          37.561181819793,
-          126.986083140125
-        ],
-        "kind": "food"
-      },
-      {
-        "name": "明洞酒店參考點",
-        "at": "14:00 後",
-        "note": "明洞住宿參考點，按你實際訂的酒店寄存行李或辦理入住。",
-        "mode": "walking",
-        "coords": [
-          37.562425442768,
-          126.984479095314
+          37.564337019606,
+          126.99081966979
         ],
         "kind": "hotels"
       },
       {
         "name": "明洞聖堂",
-        "at": "下午",
+        "at": "入住後",
         "note": "看紅磚外牆、正面階梯，順路逛明洞。",
         "mode": "walking",
         "coords": [
@@ -59,7 +37,7 @@ const routeDays = [
       },
       {
         "name": "The Spot Fabulous",
-        "at": "15:30",
+        "at": "傍晚有時間才加",
         "note": "下午茶分無花果提拉米蘇。",
         "mode": "walking",
         "coords": [
@@ -70,7 +48,7 @@ const routeDays = [
       },
       {
         "name": "Olive Young 明洞",
-        "at": "下午",
+        "at": "傍晚",
         "note": "按需要逛明洞旗艦店，附近也可到 nyunyu。",
         "mode": "walking",
         "coords": [
@@ -81,7 +59,7 @@ const routeDays = [
       },
       {
         "name": "烏達里家 明洞",
-        "at": "18:00",
+        "at": "約 19:00",
         "note": "晚餐吃醬油蟹，可換同區的明洞營養中心。",
         "mode": "walking",
         "coords": [
@@ -92,6 +70,17 @@ const routeDays = [
       }
     ],
     "options": [
+      {
+        "name": "明洞餃子總店",
+        "at": "備選",
+        "note": "首日可作晚餐替換，或另一天到訪。",
+        "mode": "walking",
+        "coords": [
+          37.561181819793,
+          126.986083140125
+        ],
+        "kind": "food"
+      },
       {
         "name": "Blue Bottle 明洞",
         "at": "備選",
@@ -144,7 +133,7 @@ const routeDays = [
       {
         "name": "景福宮・光化門",
         "at": "09:40",
-        "note": "明洞搭 4 號線到忠武路，轉 3 號線至景福宮站。目標看 10:00 守門將交接。",
+        "note": "可搭 3 號線由乙支路三街直達景福宮站。目標看 10:00 守門將交接。",
         "mode": "transit",
         "coords": [
           37.57582,
@@ -272,7 +261,7 @@ const routeDays = [
       {
         "name": "Fritz 苑西店",
         "at": "09:00",
-        "note": "明洞轉 3 號線到安國，早餐喝手沖配可頌。",
+        "note": "乙支路三街搭 3 號線一站到安國，早餐喝手沖配可頌。",
         "mode": "walking",
         "coords": [
           37.577668688063,
@@ -356,7 +345,7 @@ const routeDays = [
       {
         "name": "LOWKEY 聖水",
         "at": "09:30",
-        "note": "明洞搭 4 號線轉 2 號線到纛島。早餐喝手沖及吃點心，也可先在酒店吃。",
+        "note": "乙支路三街搭 2 號線到纛島。早餐喝手沖及吃點心，也可先在酒店吃。",
         "mode": "walking",
         "coords": [
           37.544196395923,
@@ -517,7 +506,7 @@ const routeDays = [
       {
         "name": "望遠市場／Hoonhoon 熱糖餅",
         "at": "11:30",
-        "note": "由明洞搭 4 號線轉 2 號線到合井，再轉 6 號線到望遠。市場午餐加熱糖餅。",
+        "note": "早餐後到乙支路入口站或乙支路三街站搭 2 號線到合井，再轉 6 號線到望遠。",
         "mode": "transit",
         "coords": [
           37.555998744236,
@@ -645,7 +634,7 @@ const routeDays = [
       {
         "name": "陵洞水芹菜 新龍山店",
         "at": "11:30",
-        "note": "明洞搭 4 號線直達新龍山，吃熱牛骨水芹湯飯。",
+        "note": "從忠武路或明洞站搭 4 號線到新龍山，吃熱牛骨水芹湯飯。",
         "mode": "transit",
         "coords": [
           37.530083349,
@@ -771,9 +760,20 @@ const routeDays = [
         "kind": "food"
       },
       {
+        "name": "Nine Tree by Parnas Seoul Myeongdong II",
+        "at": "早餐後",
+        "note": "退房並向酒店確認寄存行李，最遲 12:00 前退房。",
+        "mode": "walking",
+        "coords": [
+          37.564337019606,
+          126.99081966979
+        ],
+        "kind": "hotels"
+      },
+      {
         "name": "南大門市場",
         "at": "約 09:30",
-        "note": "先在酒店退房寄存行李。4 號線由明洞搭一站到會賢，從 5 號出口到市場。",
+        "note": "從忠武路搭 4 號線到會賢站，經 5 號出口到市場。",
         "mode": "transit",
         "coords": [
           37.559186340104,
@@ -793,20 +793,20 @@ const routeDays = [
         "kind": "food"
       },
       {
-        "name": "明洞酒店參考點",
-        "at": "約 13:00",
-        "note": "回實際入住的酒店取行李。此圖以明洞莊作參考。",
+        "name": "Nine Tree by Parnas Seoul Myeongdong II",
+        "at": "約 14:30",
+        "note": "取回行李，準備前往機場。",
         "mode": "walking",
         "coords": [
-          37.562425442768,
-          126.984479095314
+          37.564337019606,
+          126.99081966979
         ],
         "kind": "hotels"
       },
       {
         "name": "首爾站 AREX",
-        "at": "按航班倒推",
-        "note": "若航班 19:00 起飛，行程以約 14:30 離開酒店作示例。到首爾站轉 AREX。",
+        "at": "取行李後",
+        "note": "從忠武路搭 4 號線到首爾站，轉 AREX 前往仁川 T1。",
         "mode": "transit",
         "coords": [
           37.5537,
@@ -815,13 +815,13 @@ const routeDays = [
         "kind": "transfer"
       },
       {
-        "name": "仁川國際機場",
-        "at": "傍晚",
-        "note": "按航班確認客運大樓，安檢後按時間吃晚餐。",
+        "name": "仁川國際機場 T1",
+        "at": "約 16:35 抵達機場",
+        "note": "目標在起飛前約 3 小時到達。19:35 乘 CX419 回港，22:40 到香港 T1。",
         "mode": "transit",
         "coords": [
-          37.4625,
-          126.4391667
+          37.44969,
+          126.45045
         ],
         "kind": "transfer"
       }

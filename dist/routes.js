@@ -22,7 +22,8 @@ function mapLink(path, params) {
 }
 
 function locationQuery(stop) {
-  if (stop.name === '仁川國際機場') return 'Incheon International Airport';
+  if (stop.name === '仁川國際機場 T1') return 'Incheon International Airport Terminal 1';
+  if (stop.kind === 'hotels') return stop.name + ', 28 Mareunnae-ro, Seoul';
   return stop.coords.join(',');
 }
 
@@ -132,11 +133,11 @@ function renderDay() {
   }
   const fit = cityOnly => {
     if (!map) return;
-    const airport = stop => stop.name === '仁川國際機場';
+    const airport = stop => stop.name === '仁川國際機場 T1';
     const shown = day.stops.filter(stop => !cityOnly || !airport(stop));
     map.fitBounds(shown.map(stop => stop.coords), { padding: [32, 32], maxZoom: 16 });
   };
-  const hasAirport = day.stops.some(stop => stop.name === '仁川國際機場');
+  const hasAirport = day.stops.some(stop => stop.name === '仁川國際機場 T1');
   cityButton.hidden = !hasAirport || !map;
   cityButton.onclick = () => fit(true);
   document.querySelector('#route-fit').onclick = () => fit(false);
