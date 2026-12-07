@@ -164,6 +164,17 @@ const routeDays = [
         "kind": "transfer"
       },
       {
+        "name": "Bunker Company 狎鷗亭",
+        "at": "約 16:45–17:30",
+        "note": "可坐下喝 Stand Latte 或手沖；若時間不足，直接去三元花園。",
+        "coords": [
+          37.526361549984,
+          127.03122874118
+        ],
+        "kind": "food",
+        "mode": "walking"
+      },
+      {
         "name": "三元花園 삼원가든",
         "at": "18:00（待訂）",
         "note": "晚餐點韓牛牛肋骨。飯後由狎鷗亭站搭 3 號線回酒店。",
